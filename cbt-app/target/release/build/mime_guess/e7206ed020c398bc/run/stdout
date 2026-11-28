@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=/workspace/cbt-app/target/release/build/mime_guess/e7206ed020c398bc/out/mime_types_generated.rs
